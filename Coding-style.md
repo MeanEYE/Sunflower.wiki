@@ -4,6 +4,7 @@ Coding style is actually [PEP 8](http://www.python.org/dev/peps/pep-0008/) with 
 
 Ok, now that you've read that nice document, _the rules_:
 * Use tabs instead of spaces. This makes it easy for everyone to use whatever tab size they want without breaking the style;
+* Use single quotes (`'`) for string and double quotes (`"`) for function documentation;
 * Class definition has 2 blank lines before and after;
 * Class definition needs to have docstring describing what it does unless class is exception;
    ```python
@@ -28,25 +29,28 @@ from gui.input_dialogs import InputDialog
 ```
 * Maximum number of horizontal characters should be 120. You can use less if you find it suitable;
 * If you have a long string you can break it into chunks using brackets. You can also do this if code would look ugly otherwise;
+
    ```python
 long_string = (
-        "This is an example of long string which is hard to "
-        "squeeze into 120 character limit."
+        'This is an example of long string which is hard to '
+        'squeeze into 120 character limit.'
     )
 ```
 * Do not use shebang in python source code files. This prevents wrong version of Python to be used.
 * No spaces between function name, opening brace and first argument name. One space after comma in arguments list:
+
    ```python
 def foo(bar, baz): pass
-foo("bar", 1)
+
+foo('bar', 1)
 ```
 * In comparison first place the data that *is compared*, second place it is *compared with*:
    ```python
 # correct
-if sys.platform == "win32": pass
+if sys.platform == 'win32': pass
 
 # honorable C style, but incorrect
-if "win32" == sys.platform: pass
+if 'win32' == sys.platform: pass
 ```
 
 *Important:* This coding style applies only if you are contributing to software itself. Plugin developers are free to use their own style. If you want your plugin to be included in default installation you will need to comply with this coding style!
