@@ -9,15 +9,15 @@ Ok, now that you've read that nice document, _the rules_:
 * Class definition needs to have docstring describing what it does unless class is exception;
    ```python
 class ExampleOne:
-    """Example class code formatting"""
+        """Example class code formatting"""
 
-    def __init__(self):
-        pass
+        def __init__(self):
+            pass
 
 
 class SecondExample:
-    """Second class example"""
-    pass
+        """Second class example"""
+        pass
 ```
 * Use `import` first followed by `from import` with one blank line in between;
    ```python
