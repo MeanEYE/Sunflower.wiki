@@ -1,5 +1,3 @@
-## Required files
-
 Plugins are directories located in `application/plugins` directory. You can name this directory any way you want but we suggest using something logical that represents its function.
 
 Sunflower requires only 2 files in your plugin directory:
