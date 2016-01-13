@@ -15,6 +15,9 @@ Additionally few variables can be passed to the command:
 * *%l*, *%L* - Name of the selected item in the left list.
 * *%r*, *%R* - Name of the selected item in the right list. 
 * *%s*, *%S* - Name of the selected item in active list.
+* *%d*, *%D* - Name of the current directory of active list.
+* *%m*, *%M* - All selected items of active list.
+* *%u*, *%U* - All selected items of active list treated like URI.
 
 Uppercase versions include full path to the selected item.
 
