@@ -7,7 +7,7 @@ Ok, now that you've read that nice document, _the rules_:
 * Use single quotes (`'`) for string and double quotes (`"`) for function documentation;
 * Class definition has 2 blank lines before and after;
 * Class definition needs to have docstring describing what it does unless class is exception;
-   ```python
+```python
 class ExampleOne:
         """Example class code formatting"""
 
@@ -20,7 +20,7 @@ class SecondExample:
         pass
 ```
 * Use `import` first followed by `from import` with one blank line in between;
-   ```python
+```python
 import os
 import gtk
 
@@ -30,7 +30,7 @@ from gui.input_dialogs import InputDialog
 * Maximum number of horizontal characters should be 120. You can use less if you find it suitable;
 * If you have a long string you can break it into chunks using brackets. You can also do this if code would look ugly otherwise;
 
-   ```python
+```python
 long_string = (
         'This is an example of long string which is hard to '
         'squeeze into 120 character limit.'
@@ -39,13 +39,13 @@ long_string = (
 * Do not use shebang in python source code files. This prevents wrong version of Python to be used.
 * No spaces between function name, opening brace and first argument name. One space after comma in arguments list:
 
-   ```python
+```python
 def foo(bar, baz): pass
 
 foo('bar', 1)
 ```
 * In comparison first place the data that *is compared*, second place it is *compared with*:
-   ```python
+```python
 # correct
 if sys.platform == 'win32': pass
 
